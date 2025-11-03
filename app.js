@@ -1,5 +1,5 @@
 async function getContinentData() {
-    const response = await fetch('http://localhost:8000/api');
+    const response = await fetch('https://first-node-api-n4vc.onrender.com/api');
     const data = await response.json()
     const container = await document.getElementById('container')
    
