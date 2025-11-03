@@ -12,8 +12,10 @@ async function getTitleData() {
 
 getTitleData()
 
-// async function getModalData() {
-//     const response = await fetch('http://localhost:8000/api');
-//     const data = await response.json()
-//     const container = document.getElementById('container')
-// }
+async function getModalData() {
+    const response = await fetch('http://localhost:8000/api');
+    const data = await response.json()
+    const modal = document.getElementById('modal')
+
+
+}

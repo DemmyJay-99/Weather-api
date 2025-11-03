@@ -69,6 +69,7 @@ h1{
     transition: all .4s;
     width: 450px;
     z-index: 2;
+    visibility: hidden;
 }
 
 .modal-title{
