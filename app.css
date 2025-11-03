@@ -54,6 +54,53 @@ h1{
     }
 }
 
+.modal{
+    background-color: hsl(272, 68%, 11%);
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 30%;
+    place-self: center;
+    /* border: 1px solid white; */
+    min-height: 250px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: all .4s;
+    width: 450px;
+    z-index: 2;
+}
+
+.modal-title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    /* padding: ; */
+    span{
+        font-size: 2rem;
+        cursor: pointer;
+    }
+}
+
+.modal-body{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 15px;
+    font-size: 1.2rem;
+    button{
+        width: 100%;
+        outline: 0;
+        border: 0;
+        background-color: rgb(63, 63, 188);
+        height: 30px;
+        border-radius: 15px;
+        font-size: 1.1rem;
+    }
+}
+
 @media (max-width: 760px){
     body{
         padding: 0 10px;
