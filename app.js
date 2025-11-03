@@ -1,0 +1,13 @@
+async function getContinentData() {
+    const response = await fetch('http://localhost:8000/api');
+    const data = await response.json()
+    const container = await document.getElementById('container')
+   
+    container.innerHTML = data.map(item => `<div class="card">
+                                            <p>${item.name}</p>
+                                            </div>`)
+                                            .join("")
+}
+
+
+getContinentData()
