@@ -56,7 +56,7 @@ h1{
 
 .modal{
     background-color: hsl(272, 68%, 11%);
-    display: flex;
+    display: none;
     flex-direction: column;
     position: fixed;
     top: 30%;
@@ -69,17 +69,21 @@ h1{
     transition: all .4s;
     width: 450px;
     z-index: 2;
-    visibility: hidden;
 }
 
-.modal-title{
+.modal.show{
+    display: flex;
+}
+
+.modal-head{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     text-align: center;
+    /* font-size: 1.2rem; */
     /* padding: ; */
-    span{
+    #modal-x{
         font-size: 2rem;
         cursor: pointer;
     }
